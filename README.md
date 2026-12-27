@@ -27,8 +27,7 @@ pip install pyautogui
 On Windows, use `python` instead of `python3` and activate the environment with `.venv\Scripts\activate`. Then:
 
 1. Add your text to `message.txt`, one message per line.
-2. In `app.py`, change the file path from `ayh\message.txt` to `message.txt`.
-3. Run `python app.py` and click into the target window within 4 seconds.
+2. Run `python app.py` and click into the target window within 4 seconds.
 
 To stop the script early, move your mouse to a corner of the screen, which triggers PyAutoGUI's built-in fail-safe. On macOS, you'll need to allow your terminal under Accessibility settings.
 
