@@ -19,8 +19,12 @@ Python and [PyAutoGUI](https://pyautogui.readthedocs.io/)
 ```bash
 git clone https://github.com/ABarqawi9/Spam-text.git
 cd Spam-text
+python3 -m venv .venv
+source .venv/bin/activate
 pip install pyautogui
 ```
+
+On Windows, use `python` instead of `python3` and activate the environment with `.venv\Scripts\activate`. Then:
 
 1. Add your text to `message.txt`, one message per line.
 2. In `app.py`, change the file path from `ayh\message.txt` to `message.txt`.
